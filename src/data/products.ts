@@ -13,8 +13,9 @@ export const products: Product[] = [
     tagline:
       "High school sports scoring and stats platform. Coaches score games live in the school portal, athletic directors run leagues and tournaments, and fans follow along on the web and in the mobile app.",
     metrics: [
+      "1,500 downloads",
+      "400 weekly active users",
       "live with schools",
-      "school portal · fan app · admin",
       "overnight agent drafts PRs",
     ],
     tech: ["expo", "supabase", "astro", "react"],

@@ -25,8 +25,8 @@ export default function Contact() {
             /contact
           </p>
           <h2 className="mt-2 max-w-2xl text-2xl text-[var(--color-fg)] md:text-3xl">
-            Open to senior IC / staff roles, AI engineering work, and
-            collaborations on indie products.
+            Always up for a conversation about AI engineering, an
+            interesting role, or a collaboration on an indie product.
           </h2>
         </div>
 

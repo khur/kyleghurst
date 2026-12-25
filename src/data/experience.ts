@@ -15,8 +15,12 @@ export const experience: ExperienceEntry[] = [
     role: "Lead AI Engineer",
     location: "Sandy, UT",
     bullets: [
-      "Leading AI engineering through MMERCH's pivot to PIQUE — created with renowned vintage fashion collector Colby Mugrabi, PIQUE is the elegant way to index, organize, and manage a collection.",
-      "Carrying the AI-augmented engineering practices established at MMERCH into a product built to stay straightforward and simple, freeing collectors to focus on their passion.",
+      "Lead engineer on PIQUE, the app for indexing, organizing, and managing a fashion collection, created with vintage collector Colby Mugrabi. Principal contributor across the eleven repositories behind it, from the first commit of MMERCH's pivot onward.",
+      "Designed the AI cataloguing pipeline: photograph a piece and models identify it, read its tag, suggest catalogue fields, estimate its value, cut out the background, and generate a flat-lay image. Each step is routed to the model that fits it — Claude, Gemini, image generation, or Core ML on the device.",
+      "Built the member app in React Native (Expo) on Supabase: shared collections with invitations and collaborator roles, messaging with push notifications, service requests, and Stripe billing, on a Postgres schema secured with row-level security.",
+      "Built PIQUE Studio in Swift for archiving shoots — an iPhone camera feeds a Mac or iPad desk that straightens, lights, and cuts out each photo on the device as it arrives, then syncs the catalogued piece into the member's collection.",
+      "Shipped the platform around it: the admin console, a marketplace, a design-token package shared by web and native, a resale-market data pipeline for pricing, and the public site.",
+      "Run the team's AI-native process — agent context files, written specs, and a running failure log in every repo — so engineers and agents start each task with the same ground truth.",
     ],
   },
   {
@@ -40,6 +44,15 @@ export const experience: ExperienceEntry[] = [
     location: "Logan, UT",
     bullets: [
       "Shipped features into a React web application for client Obra under an outsourced delivery model, contributing across multiple cross-functional teams.",
+    ],
+  },
+  {
+    start: "2023.10",
+    end: "2025.04",
+    company: "Career break",
+    role: "Stay-at-home dad",
+    bullets: [
+      "Stepped away from full-time work to be home with family — one of the best stretches of my life. Kept Pickleball Plus maintained on the side.",
     ],
   },
   {
