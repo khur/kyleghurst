@@ -14,7 +14,7 @@ export default function Products() {
             </h2>
           </div>
           <p className="hidden font-mono text-xs text-[var(--color-fg-muted)] sm:block">
-            independent · shipping
+            independent · in active development
           </p>
         </div>
 

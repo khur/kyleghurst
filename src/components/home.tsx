@@ -1,6 +1,7 @@
 import Header from "@/components/header";
 import Hero from "@/components/hero";
 import About from "@/components/about";
+import Ai from "@/components/ai";
 import Experience from "@/components/experience";
 import Products from "@/components/products";
 import SideProjects from "@/components/side-projects";
@@ -20,7 +21,7 @@ export default function Home() {
           <About />
         </Reveal>
         <Reveal>
-          <Experience />
+          <Ai />
         </Reveal>
         <Reveal>
           <Products />
@@ -30,6 +31,9 @@ export default function Home() {
         </Reveal>
         <Reveal>
           <EarlierProjects />
+        </Reveal>
+        <Reveal>
+          <Experience />
         </Reveal>
         <Reveal>
           <Skills />

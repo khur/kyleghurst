@@ -8,16 +8,80 @@ export type Product = {
 
 export const products: Product[] = [
   {
+    name: "Parrot Scoring",
+    url: "https://parrotscoring.com",
+    tagline:
+      "High school sports scoring and stats platform. Coaches score games live in the school portal, athletic directors run leagues and tournaments, and fans follow along on the web and in the mobile app.",
+    metrics: [
+      "live with schools",
+      "school portal · fan app · admin",
+      "overnight agent drafts PRs",
+    ],
+    tech: ["expo", "supabase", "astro", "react"],
+  },
+  {
+    name: "Mynarch",
+    url: "",
+    tagline:
+      "Desktop financial analysis tool built on a fork of VS Code. Ingests bank and card statements, categorizes transactions, and produces P&Ls and financial statements — and the data never leaves the machine.",
+    metrics: [
+      "claude builds from schema only",
+      "local models analyze",
+      "every ai answer comes from a deterministic report",
+    ],
+    tech: ["code-oss", "typescript", "sqlite", "claude", "ollama"],
+  },
+  {
+    name: "noine",
+    url: "https://www.noine.app",
+    tagline:
+      "Audio clip sharing for iMessage — send short sound bites as reactions in a conversation. Like Giphy, but for audio.",
+    metrics: ["live on the app store", "imessage app + web"],
+    tech: ["sveltekit", "swift", "supabase", "vercel"],
+  },
+  {
+    name: "Ready Set Bracket",
+    url: "https://readysetbracket.com",
+    tagline:
+      "Sport-agnostic tournament and league platform. Sports are plugins and the engine never reads a raw score, so a pickleball bracket and a Ryder Cup-style golf side event run on the same core.",
+    metrics: ["sports as plugins", "pure engine · no i/o", "one login across sports"],
+    tech: ["next.js", "drizzle", "supabase", "pnpm workspaces"],
+  },
+  {
     name: "Pickleball Plus",
     url: "https://pickleballplusapp.com",
     tagline:
       "Native iOS app for pickleball players, with a global court database harvested at zero API cost.",
     metrics: [
-      "20,000+ monthly visitors",
+      "1,500 → 20,000 monthly active users",
       "8,500 → 22,600 courts worldwide",
       "zero api cost",
     ],
     tech: ["swift", "firebase", "google places", "overpass"],
+  },
+  {
+    name: "Neglect Detector",
+    url: "",
+    tagline:
+      "Daily pipeline that finds iOS apps with real users and no one maintaining them. Facts are stored first and scored with plain arithmetic; an LLM writes the research brief, and a person makes every call.",
+    metrics: [
+      "fetch → parse → score → alert",
+      "versioned, re-runnable scoring",
+      "human verdicts train the next score",
+    ],
+    tech: ["typescript", "postgres", "drizzle", "claude api", "react"],
+  },
+  {
+    name: "JSON VIZ",
+    url: "https://jsonviz.com",
+    tagline:
+      "Connect, transform, and chart live data with no backend code. Point it at REST, GraphQL, WebSocket, or SSE, shape the response with a chain of transforms, and drop it on a dashboard.",
+    metrics: [
+      "ai drafts connectors from a plain-english goal",
+      "self-corrects from runtime errors",
+      "pg_cron scheduled refresh",
+    ],
+    tech: ["react", "supabase", "highcharts", "claude api"],
   },
   {
     name: "Flip It Golf",
@@ -32,40 +96,19 @@ export const products: Product[] = [
     tech: ["swift", "ios", "astro", "deep-links"],
   },
   {
-    name: "Parrot Scoring",
-    url: "https://parrotscoring.com",
+    name: "Pickleballverse",
+    url: "https://pickleballverse.com",
     tagline:
-      "Live scoring platform for high school athletics, expanding across Utah school deployments.",
-    metrics: ["multi-source ingestion", "real-time updates"],
-    tech: ["cloudflare workers", "postgres", "react"],
+      "Pro pickleball data platform — players, matches, ratings, tournaments, and leagues resolved into canonical entities, refreshed nightly, and visualized on the web.",
+    metrics: ["nightly refresh pipeline", "entity resolution", "published json apis"],
+    tech: ["python", "postgres", "react", "tanstack query"],
   },
   {
-    name: "Workout Surplus",
-    url: "",
+    name: "Desk Side Records",
+    url: "https://desksiderecords.com",
     tagline:
-      "Liquidation gym-equipment pricing intelligence — scrapers, enrichment pipeline, classification system.",
-    metrics: ["ebay + play-it-again-sports scrapers", "trigger-based enrichment"],
-    tech: ["puppeteer", "postgres", "node"],
-  },
-  {
-    name: "Lunchbox Hands",
-    url: "https://lunchboxhands.com",
-    tagline:
-      "Free developer tools site with a Cloudflare Worker marketing engine that scrapes Reddit and HN trends.",
-    metrics: ["migrated vite spa → astro for seo", "reddit + hn trend scraping"],
-    tech: ["astro", "cloudflare workers", "postgres"],
-  },
-  {
-    name: "Pluvv",
-    url: "",
-    tagline:
-      "End-to-end-encrypted, Discord-style messenger — client-side NaCl encryption with a real-time LiveView UI.",
-    metrics: [
-      "deprecated · built as a demo",
-      "e2ee by default",
-      "encrypted file + voice storage",
-      "~$6/month infra",
-    ],
-    tech: ["elixir", "phoenix liveview", "postgres", "fly.io"],
+      "Instrumental sessions for the workday. A local toolkit takes each session from idea to a YouTube-ready video — music generation, stem splitting, and chaptering all run on one Mac.",
+    metrics: ["local music models", "human picks, fixes, and mixes"],
+    tech: ["python", "demucs", "astro", "cloudflare workers"],
   },
 ];

@@ -1,10 +1,28 @@
 export type SideProject = {
   name: string;
-  url: string;
+  url?: string;
   tagline: string;
 };
 
 export const sideProjects: SideProject[] = [
+  {
+    name: "Swing the Lumber",
+    url: "https://swingthelumber.com",
+    tagline:
+      "Baseball bat finder — four questions in, a short list of league-legal, right-sized bats out.",
+  },
+  {
+    name: "How to, Boomer!",
+    url: "https://howtoboomer.com",
+    tagline:
+      "Games, guides, and printables that help boomers talk with their Gen Z and millennial kids.",
+  },
+  {
+    name: "Lunchbox Hands",
+    url: "https://lunchboxhands.com",
+    tagline:
+      "Free developer tools, with a Cloudflare Worker that scrapes Reddit and HN trends for marketing.",
+  },
   {
     name: "Find My Kennel",
     url: "https://findmykennel.com",
@@ -16,6 +34,28 @@ export const sideProjects: SideProject[] = [
     url: "https://golfcoursesurplus.com",
     tagline:
       "Deal-sniping pipeline for surplus golf gear, surfacing live finds from eBay and SidelineSwap.",
+  },
+  {
+    name: "Workout Surplus",
+    tagline:
+      "Pricing intelligence for liquidation gym equipment — scrapers, enrichment, classification.",
+  },
+  {
+    name: "Whoosh",
+    tagline:
+      "3D slingshot-plane game for small kids. One finger, nothing to read, no ads or tracking.",
+  },
+  {
+    name: "TreSuns",
+    url: "https://tresuns.com",
+    tagline:
+      "Concept eyewear brand, built end-to-end around AI-generated product photography.",
+  },
+  {
+    name: "Average Internet Brand",
+    url: "https://averageinternetbrand.com",
+    tagline:
+      "The internet's most statistically unremarkable brand. A deadpan merch storefront.",
   },
   {
     name: "Untamed Kindness",

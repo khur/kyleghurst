@@ -1,6 +1,6 @@
 export type EarlierProject = {
   name: string;
-  url: string;
+  url?: string;
   tagline: string;
 };
 
@@ -16,9 +16,8 @@ export const earlierProjects: EarlierProject[] = [
     tagline: "A social network for Punks — connect across the punkverse.",
   },
   {
-    name: "How to, Boomer!",
-    url: "https://howtoboomer.com/",
+    name: "Pluvv",
     tagline:
-      "A toolset helping the boomer generation communicate with their Gen Z & millennial children.",
+      "End-to-end-encrypted, Discord-style messenger in Elixir and Phoenix LiveView. Built as a demo, since retired.",
   },
 ];

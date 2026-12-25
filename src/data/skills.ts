@@ -6,7 +6,7 @@ export type SkillGroup = {
 export const skillGroups: SkillGroup[] = [
   {
     label: "languages",
-    items: ["TypeScript", "JavaScript", "Swift", "Elixir", "HTML", "CSS", "SQL"],
+    items: ["TypeScript", "JavaScript", "Swift", "Python", "Elixir", "HTML", "CSS", "SQL"],
   },
   {
     label: "frontend",
@@ -14,7 +14,10 @@ export const skillGroups: SkillGroup[] = [
       "React",
       "React Native (Expo)",
       "Next.js",
+      "SvelteKit",
       "Astro",
+      "Three.js",
+      "TanStack Query",
       "Gatsby",
       "Tailwind CSS",
       "Redux",
@@ -46,6 +49,9 @@ export const skillGroups: SkillGroup[] = [
     label: "data & pipelines",
     items: [
       "PostgreSQL",
+      "SQLite",
+      "Drizzle",
+      "row-level security",
       "triggers · materialized views",
       "pg_cron · pgvector",
       "Firebase",
@@ -77,16 +83,25 @@ export const skillGroups: SkillGroup[] = [
     label: "ai & automation",
     items: [
       "Claude API",
+      "Claude Agent SDK",
+      "Claude Code · subagents · skills",
+      "Ollama · local models",
+      "OpenAI API",
       "agentic workflows",
+      "scheduled background agents",
+      "schema-only prompting",
       "structured prompt patterns",
       "RAG",
-      "multi-platform content pipelines",
+      "generative audio pipelines",
+      "llms.txt",
     ],
   },
   {
     label: "practice",
     items: [
       "AI-native development",
+      "spec → plan → build → review",
+      "human-in-the-loop design",
       "distributed team leadership",
       "post-acquisition integration",
       "mentorship",
